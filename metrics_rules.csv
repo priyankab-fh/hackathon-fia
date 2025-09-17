@@ -1,0 +1,45 @@
+metric_name,condition,points,status_label,action_tip
+Minimum Order Value,No minimum order,5,Perfect,Keep offering no minimum order to attract more customers.
+Minimum Order Value,≤ £10,3,Good,Your low minimum order is attractive—maintain this to keep impulse buyers.
+Minimum Order Value,£11–25,1,Acceptable,Consider lowering the minimum to encourage more small orders.
+Minimum Order Value,> £25,0,Critical,High minimum order may discourage new customers; reduce it.
+Discount Percentage,> 25%,11,Perfect,Great discounts—continue promoting them to maintain traffic.
+Discount Percentage,11–25%,8,Good,Your discounts are solid—promote them on social media for better reach.
+Discount Percentage,≤ 10%,4,Needs Improvement,Increase discounts or run occasional offers to stay competitive.
+Discount Percentage,No discount,0,Critical,Introduce at least small discounts to boost sales.
+Social Media Posts,Scheduled this week,5,Good,Consistent social posts help visibility—keep it up.
+Social Media Posts,No scheduled post,0,Needs Improvement,Schedule at least one post per week to stay in customers’ minds.
+Google Pin Status,Set & correct,4,Good,Your location is visible—ensure details stay accurate.
+Google Pin Status,Not set,0,Critical,Set up Google Pin immediately so customers can find you.
+Order Cancellation Rate,0%,11,Perfect,Excellent reliability—maintain current order processes.
+Order Cancellation Rate,1–5%,8,Good,Low cancellations—monitor to keep it that way.
+Order Cancellation Rate,5–10%,3,Needs Improvement,Investigate reasons for cancellations and address them.
+Order Cancellation Rate,> 10%,0,Critical,High cancellations—review menu accuracy and delivery issues.
+Foodhub Rating,≥ 4.5,11,Perfect,Fantastic rating—keep delighting customers.
+Foodhub Rating,4.0–4.4,8,Good,Strong rating—look for small improvements to reach 4.5+.
+Foodhub Rating,3.5–3.9,3,Needs Improvement,Collect feedback and fix recurring complaints.
+Foodhub Rating,< 3.5,0,Critical,Service quality needs urgent attention—train staff and review menu.
+New Customer Orders %,> 10%,5,Good,Healthy growth in new customers—continue marketing.
+New Customer Orders %,5–10%,3,Acceptable,Good but aim for more first-time customers.
+New Customer Orders %,< 5%,0,Needs Improvement,Run promotions to attract more new customers.
+Weekly Sales Growth,> 5%,11,Perfect,Excellent growth—keep momentum through promotions.
+Weekly Sales Growth,1–5%,8,Good,Steady growth—consider small campaigns to boost further.
+Weekly Sales Growth,±1%,4,Acceptable,Sales are flat—explore new offers or marketing.
+Weekly Sales Growth,Decrease,0,Critical,Sales dropping—investigate and act quickly.
+Average Wait Time,< 30 mins,11,Perfect,Great service speed—keep it consistent.
+Average Wait Time,30–40 mins,8,Good,Acceptable but aim for <30 mins.
+Average Wait Time,41–50 mins,3,Needs Improvement,Reduce kitchen or delivery delays.
+Average Wait Time,> 50 mins,0,Critical,Too slow—optimize kitchen workflow urgently.
+SMS Promotions,Scheduled,3,Good,Good engagement strategy—continue scheduling SMS campaigns.
+SMS Promotions,Not scheduled,0,Needs Improvement,Plan regular SMS promotions to boost repeat orders.
+Loyalty Points,Active,3,Good,Loyalty programme encourages repeat customers—maintain and promote it.
+Loyalty Points,Not active,0,Needs Improvement,Launch a loyalty programme to increase customer retention.
+Coupons,Active,5,Good,Coupons drive orders—keep offering attractive deals.
+Coupons,Not active,0,Needs Improvement,Create coupons to encourage first-time and repeat orders.
+Marketing Automation,Enabled,3,Good,Automated marketing saves time—continue leveraging it.
+Marketing Automation,Not enabled,0,Needs Improvement,Enable marketing automation to increase reach.
+Scheduled Orders,Enabled,3,Good,Pre-order option improves planning—keep it available.
+Scheduled Orders,Not enabled,0,Needs Improvement,Enable scheduled orders to capture planned purchases.
+Store Open Hours,> 12 hrs/day,8,Perfect,Excellent availability—keep staff schedules consistent.
+Store Open Hours,8–12 hrs/day,5,Good,Decent hours—consider extending during peak times.
+Store Open Hours,< 8 hrs/day,0,Needs Improvement,Extend opening hours to serve more customers.
